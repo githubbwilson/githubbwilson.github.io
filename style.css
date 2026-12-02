@@ -1,1 +1,113 @@
 
+/* Import the Google web fonts you want to use for online sites*/
+@import url('https://fonts.googleapis.com/css?family=Comfortaa');
+@import url('https://fonts.googleapis.com/css?family=Google Sans');
+@import url('https://fonts.googleapis.com/css?family=Oswald');
+@import url('https://fonts.googleapis.com/css?family=Roboto Mono');
+/*  */
+
+/* Local downloded Google web fonts to use offline */
+/* comfortaa-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Comfortaa';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/comfortaa-v47-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* google-sans-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/google-sans-v67-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* oswald-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/oswald-v57-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-mono-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/roboto-mono-v31-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@view-transition {
+  navigation: auto 
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* background-color: #555; */
+  background-color: rgba(22, 22, 22, 1); 
+  font-family: 'Comfortaa', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.4rem;
+  line-height: 2rem;
+  color: white;
+}
+button {
+  all: unset;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  white-space: nowrap;
+}
+/* a[data-ext="yes"]::after {
+  content: url('./img/svg/ext_link.svg');
+} */
+
+h1 {
+  font-size: 2.2rem;
+  color: white;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  color: white;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+nav span { cursor: pointer; }
+
+/*  */
+
+html { background-color: #333; }
+.box {
+  position: relative;
+  border: solid 0.2rem olive;
+  padding: 1rem;
+  margin-top: 2rem;
+  background-color: #333;
+  color: aliceblue;
+}
+.box-title {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  /* text-align: center; */
+  background-color: olive;
+  padding: 0 8px;
+}
